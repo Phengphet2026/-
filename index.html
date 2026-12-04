@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ທ່ອງທ່ຽວເມືອງທ່າແຂກ</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background: #f5f8f6;
+    color: #333;
+}
+
+header {
+    background: #087f5b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background: #075c43;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+.hero {
+    height: 400px;
+    background:
+    linear-gradient(#0005,#0005),
+    url('https://images.unsplash.com/photo-1501785888041-af3ef285b470')
+    center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.container {
+    padding: 40px 8%;
+}
+
+.container h2 {
+    text-align: center;
+    color: #087f5b;
+    margin-bottom: 25px;
+}
+
+.places {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px #0002;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #087f5b;
+    padding: 12px;
+}
+
+.card p {
+    padding: 0 12px 15px;
+    line-height: 1.7;
+}
+
+button {
+    background: #087f5b;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 0 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #064b37;
+}
+
+.about {
+    background: #e0f2e9;
+    line-height: 2;
+    text-align: center;
+}
+
+footer {
+    background: #075c43;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>ທ່ອງທ່ຽວເມືອງທ່າແຂກ</h1>
+    <p>ເມືອງງາມ ທຳມະຊາດສວຍ
+    ວັດທະນະທຳລ້ຳຄ່າ</p>
+</header>
+
+<nav>
+    <a href="#home">ໜ້າຫຼັກ</a>
+    <a href="#places">ສະຖານທີ່</a>
+    <a href="#about">ກ່ຽວກັບ</a>
+    <a href="#contact">ຕິດຕໍ່</a>
+</nav>
+
+<section class="hero" id="home">
+    <div>
+        <h2>ຍິນດີຕ້ອນຮັບສູ່ເມືອງທ່າແຂກ</h2>
+        <p>ຄົ້ນພົບຄວາມງາມຂອງແຂວງຄຳມ່ວນ</p>
+    </div>
+</section>
+
+<section class="container" id="places">
+    <h2>ສະຖານທີ່ທ່ອງທ່ຽວ</h2>
+
+    <div class="places">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b">
+            <h3>1. ແຄມຂອງທ່າແຂກ</h3>
+            <p>ຊົມວິວແມ່ນ້ຳຂອງ
+            ແລະບັນຍາກາດຍາມແລງທີ່ສວຍງາມ.</p>
+            <button onclick="showInfo('ແຄມຂອງທ່າແຂກ')">
+                ເບິ່ງລາຍລະອຽດ
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5">
+            <h3>2. ຖ້ຳກອງລໍ</h3>
+            <p>ສຳຜັດກັບຄວາມງາມຂອງຖ້ຳ
+            ແລະທຳມະຊາດອັນອຸດົມສົມບູນ.</p>
+            <button onclick="showInfo('ຖ້ຳກອງລໍ')">
+                ເບິ່ງລາຍລະອຽດ
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+            <h3>3. ຖ້ຳພະບ້າ</h3>
+            <p>ສະຖານທີ່ທ່ອງທ່ຽວ
+            ທາງທຳມະຊາດ ແລະວັດທະນະທຳ.</p>
+            <button onclick="showInfo('ຖ້ຳພະບ້າ')">
+                ເບິ່ງລາຍລະອຽດ
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2">
+            <h3>4. ຕົວເມືອງທ່າແຂກ</h3>
+            <p>ສຳຜັດກັບສະຖາປັດຕະຍະກຳ
+            ແລະວິຖີຊີວິດຂອງຄົນທ້ອງຖິ່ນ.</p>
+            <button onclick="showInfo('ຕົວເມືອງທ່າແຂກ')">
+                ເບິ່ງລາຍລະອຽດ
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<section class="container about" id="about">
+    <h2>ກ່ຽວກັບເມືອງທ່າແຂກ</h2>
+    <p>
+    ເມືອງທ່າແຂກແມ່ນເມືອງເອກ
+    ຂອງແຂວງຄຳມ່ວນ ສປປ ລາວ.
+    ເປັນເມືອງທີ່ມີທຳມະຊາດງົດງາມ
+    ມີວັດທະນະທຳ ແລະມີສະຖານທີ່
+    ທ່ອງທ່ຽວຫຼາກຫຼາຍ.
+    </p>
+</section>
+
+<section class="container" id="contact">
+    <h2>ຕິດຕໍ່ສອບຖາມ</h2>
+    <p style="text-align:center">
+        ສົນໃຈທ່ອງທ່ຽວເມືອງທ່າແຂກ
+        ສາມາດສອບຖາມຂໍ້ມູນໄດ້
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 ເວັບໄຊທ໌ທ່ອງທ່ຽວເມືອງທ່າແຂກ</p>
+    <p>ແຂວງຄຳມ່ວນ | ສປປ ລາວ</p>
+</footer>
+
+<script>
+function showInfo(place) {
+    alert("ທ່ານກຳລັງເບິ່ງຂໍ້ມູນ: " + place);
+}
+</script>
+
+</body>
+</html>
